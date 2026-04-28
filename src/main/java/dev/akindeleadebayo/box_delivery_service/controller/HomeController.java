@@ -7,6 +7,6 @@ public class HomeController {
 
     @GetMapping("/")
     public String home() {
-        return "Box Delivery Service is running 🚀";
+        return "Box Delivery Service is running.";
     }
 }
